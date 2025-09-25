@@ -93,3 +93,6 @@ EmbedBuilder will automatically make the message non ephemeral if in a context t
 .set_ephemeral()
 ```
 Aliases: `.ephemeral()`
+
+## More info:
+- [Advanced Features](https://github.com/Ypuf/EmbedBuilder/wiki/Advanced-Features)
