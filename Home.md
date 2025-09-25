@@ -46,7 +46,7 @@ async def hello(ctx):
 ```
 
 ## Contents
-no idea havent made them yet!
+- [Core Features](https://github.com/Ypuf/EmbedBuilder/wiki/Core-Features)
 
 ## Issues
 Just yell at me, make an issue on the github and ggs i'll fix it soon
