@@ -21,7 +21,7 @@ pip install py-embedbuilder
 From the source:
 ```
 git clone https://github.com/Ypuf/EmbedBuilder
-cd Equicord
+cd EmbedBuilder
 ```
 Build EmbedBuilder:
 ```
