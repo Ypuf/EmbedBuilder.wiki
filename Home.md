@@ -46,7 +46,9 @@ async def hello(ctx):
 ```
 
 ## Contents
+- [Getting Started](https://github.com/Ypuf/EmbedBuilder/wiki/Getting-Started)
 - [Core Features](https://github.com/Ypuf/EmbedBuilder/wiki/Core-Features)
+- [Advanced Features](https://github.com/Ypuf/EmbedBuilder/wiki/Advanced-Features)
 
 ## Issues
 Just yell at me, make an issue on the github and ggs i'll fix it soon
