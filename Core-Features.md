@@ -1,5 +1,4 @@
-# Core Features
-These are how you *build* embeds with embedbuilder. All methods can be chained together and you ALWAYS finish with .send(), do not be like me and forget constantly 
+These are how you *build* embeds with EmbedBuilder. All methods can be chained together and you ALWAYS finish with .send(), do not be like me and forget constantly 
 
 ## Title & Description
 ```py
