@@ -1,4 +1,3 @@
-# Advanced Features
 EmbedBuilder has some cool QoL stuff that is on the more advanced side of things
 
 ## Chunking (Handling Long Descriptions)
