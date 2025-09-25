@@ -10,6 +10,7 @@ await EmbedBuilder(ctx) \
 ```
 - Title limit: 256 chars
 - Description limit: 4096 chars, past that it starts chunking (add link for advanced features later). 
+
 Aliases:  `.title()`, `.description()`, `.desc()`
 
 ## Colours
@@ -44,6 +45,7 @@ Aliases: `.footer()`
 .add_field("Another", "More text")  # inline is False by default
 ```
 Multiple fields at once:
+
 Tuple input is, (Field Title, Field Value, Inline)
 ```py
 fields = [
