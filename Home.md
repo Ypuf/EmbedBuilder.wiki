@@ -15,7 +15,8 @@ Through PyPI
 ```
 pip install py-embedbuilder
 ```
-From the source:
+
+Or from the source:
 ```
 git clone https://github.com/Ypuf/EmbedBuilder
 cd EmbedBuilder
