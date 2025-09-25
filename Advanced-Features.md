@@ -59,14 +59,14 @@ Aliases: `.delete_after()`, `.delete()`
 .set_tts(True)             # text-to-speech
 .set_suppress_embeds(True) # hides other embeds in the message
 ```
-
+Aliases: `.silent()`, `.tts()`, `.suppress()`, `.suppress_embeds()`
 ## Mention/Reply Behaviour
 ```py
 .set_reply(True)          # reply to command message
 .set_reply(False)         # send normally
 .set_mention_author(True) # ping the author when replying
 ```
-
+Aliases: `.reply()`, `.mention_author()`
 ## Stickers
 ```py
 .set_stickers([sticker1, sticker2])
