@@ -1,6 +1,3 @@
-# EmbedBuilder Wiki
-
-## Description
 EmbedBuilder is a python library that simplifies/shortens discord's long and annoying embed creation process
 Instead of writing a ton of repetitive code you could write most really long embeds in 1 line
 
