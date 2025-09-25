@@ -42,7 +42,7 @@ Aliases: `.footer()`
 ## Fields
 ```py
 .add_field("Name", "Value", inline=True)
-.add_field("Another", "More text")  # inline is False by default
+.add_field("Another", "More text") # inline is False by default
 ```
 Multiple fields at once:
 
@@ -51,7 +51,7 @@ Tuple input is, (Field Title, Field Value, Inline)
 fields = [
     ("First", "Value", True),
     ("Second", "Another value", False)
-    ("Third", "More values")   # youd never guess what inline is by default
+    ("Third", "More values") # youd never guess what inline is by default
 ]
 await EmbedBuilder(ctx).add_fields(fields).send()
 ```
@@ -59,8 +59,8 @@ Aliases: `.field()`, `.fields()`
 
 ## Images & Thumbnails
 ```py
-.set_thumbnail("https://example.com/thumb.png")  # small, top-right
-.set_image("https://example.com/big.png")        # large, bottom
+.set_thumbnail("https://example.com/thumb.png") # small, top-right
+.set_image("https://example.com/big.png")       # large, bottom
 ```
 Aliases: `.thumb()`, `.img()`
 
@@ -79,9 +79,17 @@ Aliases: `.content()`
 
 ## Timestamps
 ```py
-.set_timestamp()                   # current time
-.set_timestamp(datetime_object)    # custom time
-.set_timezone("America/New_York")  # change timezone
+.set_timestamp()                  # current time
+.set_timestamp(datetime_object)   # custom time
+.set_timezone("America/New_York") # change timezone
 ```
 Aliases: `.timestamp()`
 
+## Ephemeral
+Make the message only appear to the sender (Only works in Interaction commands, context menus or component interactions)
+
+EmbedBuilder will automatically make the message non ephemeral if in a context that can't handle ephemeral messages
+```py
+.set_ephemeral()
+```
+Aliases: `.ephemeral()`
