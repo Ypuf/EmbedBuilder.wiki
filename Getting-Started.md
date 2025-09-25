@@ -27,7 +27,7 @@ async def hello(interaction: discord.Interaction):
 ```
 
 ## More info
-- probaly core features or something yay
+- [Core Features](https://github.com/Ypuf/EmbedBuilder/wiki/Core-Features)
 
 ***
 This page is really only about getting to a working embed so it's just a copy of the Home page stuff but a lil less info overload
